@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "FunFund",
+    "slug": "funfund",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "funfund",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.hugo.funfund",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "FunFund uses your location to find things to do nearby."
+      }
+    },
+    "android": {
+      "package": "com.hugo.funfund",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0F19"
+      },
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow FunFund to use your location to suggest nearby activities."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      }
+    }
+  }
+}
